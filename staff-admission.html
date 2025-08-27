@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Staff Admission - DayCare Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <h1>🏠 DayCare Management System</h1>
+      <p>Comprehensive Management Solution for Childcare Services</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+      <ul>
+        <li><a href="index.html">🏠 Home</a></li>
+        <li><a href="about.html">ℹ️ About</a></li>
+        <li><a href="child-admission.html">👶 Child Admission</a></li>
+        <li><a href="staff-admission.html" class="active">👥 Staff Admission</a></li>
+        <li><a href="records.html">📊 Records</a></li>
+      </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+      <div class="form-container">
+        <h2>👥 Staff Admission Form</h2>
+        <div id="staff-alert"></div>
+        
+        <form id="staffForm">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="staff-name">Full Name *</label>
+              <input type="text" id="staff-name" name="full_name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="staff-age">Age *</label>
+              <input type="number" id="staff-age" name="age" min="18" max="70" required>
+            </div>
+
+            <div class="form-group">
+              <label for="staff-gender">Gender *</label>
+              <select id="staff-gender" name="gender" required>
+                <option value="">Select Gender</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="staff-role">Role *</label>
+              <select id="staff-role" name="role" required>
+                <option value="">Select Role</option>
+                <option value="Teacher">Teacher</option>
+                <option value="Caregiver">Caregiver</option>
+                <option value="Admin">Admin</option>
+                <option value="Cook">Cook</option>
+                <option value="Cleaner">Cleaner</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="staff-join-date">Joining Date *</label>
+              <input type="date" id="staff-join-date" name="join_date" required>
+            </div>
+
+            <div class="form-group">
+              <label for="staff-contact">Contact Number *</label>
+              <input type="tel" id="staff-contact" name="contact_number" pattern="[0-9]{10,15}" required>
+            </div>
+
+            <div class="form-group">
+              <label for="staff-email">Email *</label>
+              <input type="email" id="staff-email" name="email" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="staff-address">Address *</label>
+            <textarea id="staff-address" name="address" rows="3" required></textarea>
+          </div>
+
+          <button type="submit" class="btn-success">✓ Register Staff</button>
+          <button type="reset" class="btn-secondary">🔄 Reset Form</button>
+        </form>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 DayCare Management System. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <!-- Script -->
+  <script src="js/script.js"></script>
+</body>
+</html>

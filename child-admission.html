@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Child Admission - DayCare Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <h1>🏠 DayCare Management System</h1>
+      <p>Comprehensive Management Solution for Childcare Services</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+      <ul>
+        <li><a href="index.html">🏠 Home</a></li>
+        <li><a href="about.html">ℹ️ About</a></li>
+        <li><a href="child-admission.html" class="active">👶 Child Admission</a></li>
+        <li><a href="staff-admission.html">👥 Staff Admission</a></li>
+        <li><a href="records.html">📊 Records</a></li>
+      </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+      <div class="form-container">
+        <h2>👶 Child Admission Form</h2>
+        <div id="child-alert"></div>
+        
+        <form id="childForm">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="child-name">Full Name *</label>
+              <input type="text" id="child-name" name="full_name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="child-age">Age *</label>
+              <input type="number" id="child-age" name="age" min="0" max="12" required>
+            </div>
+
+            <div class="form-group">
+              <label for="child-gender">Gender *</label>
+              <select id="child-gender" name="gender" required>
+                <option value="">Select Gender</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="child-dob">Date of Birth *</label>
+              <input type="date" id="child-dob" name="dob" required>
+            </div>
+
+            <div class="form-group">
+              <label for="parent-name">Parent/Guardian Name *</label>
+              <input type="text" id="parent-name" name="parent_name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="child-contact">Contact Number *</label>
+              <input type="tel" id="child-contact" name="contact_number" pattern="[0-9]{10,15}" required>
+            </div>
+
+            <div class="form-group">
+              <label for="admission-date">Admission Date *</label>
+              <input type="date" id="admission-date" name="admission_date" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="child-address">Address *</label>
+            <textarea id="child-address" name="address" rows="3" required></textarea>
+          </div>
+
+          <button type="submit" class="btn-success">✓ Register Child</button>
+          <button type="reset" class="btn-secondary">🔄 Reset Form</button>
+        </form>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 DayCare Management System. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <!-- Script -->
+  <script src="js/script.js"></script>
+</body>
+</html>

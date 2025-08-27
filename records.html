@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Records - DayCare Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <h1>🏠 DayCare Management System</h1>
+      <p>Comprehensive Management Solution for Childcare Services</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+      <ul>
+        <li><a href="index.html">🏠 Home</a></li>
+        <li><a href="about.html">ℹ️ About</a></li>
+        <li><a href="child-admission.html">👶 Child Admission</a></li>
+        <li><a href="staff-admission.html">👥 Staff Admission</a></li>
+        <li><a href="records.html" class="active">📊 Records</a></li>
+      </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+      <div class="form-container">
+        <h2>📊 Records Management</h2>
+
+        <!-- Buttons to switch between children and staff -->
+        <div style="margin-bottom: 2rem;">
+          <button onclick="showRecords('children')" class="btn-primary" id="childrenBtn">👶 Children Records</button>
+          <button onclick="showRecords('staff')" class="btn-secondary" id="staffBtn">👥 Staff Records</button>
+        </div>
+
+        <!-- Search Section -->
+        <div class="search-container">
+          <div class="search-grid">
+            <div class="form-group">
+              <label for="search-field">Search by:</label>
+              <select id="search-field">
+                <option value="id">ID</option>
+                <option value="name">Name</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="search-value">Search value:</label>
+              <input type="text" id="search-value" placeholder="Enter search term...">
+            </div>
+            <div>
+              <button onclick="searchRecords()" class="btn-primary">🔍 Search</button>
+              <button onclick="showAllRecords()" class="btn-secondary">📋 Show All</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Records Table -->
+        <div id="records-display">
+          <div class="no-records">
+            <p>Click on "Children Records" or "Staff Records" to view data</p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 DayCare Management System. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <!-- Script -->
+  <script src="js/script.js"></script>
+</body>
+</html>
+
